@@ -147,20 +147,20 @@ export const research = {
     index: "04",
     kicker: "Research",
     name: "ML Copilot Agent",
-    tagline: "Plain English in. A full analysis out.",
+    tagline: "From a brief to an auditable analysis.",
     description:
-      "An LLM-guided, sandboxed agent that runs complete machine-learning analyses from natural-language instructions instead of code — validated across four real oncology case studies with published, peer-reviewed metrics.",
-    status: "Under peer review · AAMAS · ASC · ES · FCGS",
+      "ML Copilot Agent runs machine learning workflows from a short brief. We evaluated how often it completed biomedical studies and where its built-in checks needed independent review.",
+    status: "Published in Expert Systems",
     accentFrom: "#0ea5e9",
     accentTo: "#7dd3fc"
   } satisfies ChapterHead,
   diagram: "/portfolio/research/diagram.png",
   stats: [
-    { value: "0.889", label: "PAM50 subtype accuracy" },
-    { value: "0.951", label: "HER2 status AUC" },
-    { value: "p=0.006", label: "Log-rank, survival model" }
+    { value: "22/27", label: "Successful benchmark runs" },
+    { value: "6/12", label: "Successful runs on additional held-out tables" },
+    { value: "9/13", label: "Deliberately flawed analyses blocked by engine checks" }
   ],
-  bullets: ["Head & neck cancer survival", "Breast & lung subtyping", "Transcriptome vs. proteome"]
+  bullets: ["Anemia classification", "Breast cancer omics", "Head & neck cancer survival"]
 };
 
 export const probx = {

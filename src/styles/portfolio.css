@@ -1197,6 +1197,30 @@
   border-top: 1px solid var(--line);
 }
 
+.p-publication {
+  margin-block: 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  background: var(--panel);
+}
+
+.p-publication h3,
+.p-publication p {
+  margin: 0 0 0.5rem;
+}
+
+.p-publication p {
+  max-width: 65ch;
+  color: var(--muted);
+}
+
+.p-publication a {
+  color: var(--gold-soft);
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
 .p-network-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
