@@ -10,6 +10,10 @@
 <p>AURA is developed by HawkFranklin Research. It offers downloaded, on-device AI models and optional online text chat using the user&#x27;s own OpenRouter connection. These modes have different data flows.</p>
 <h2>Downloaded models and local chat</h2>
 <p>Downloaded models perform inference on your device. AURA does not upload local chat conversations to OpenRouter. No OpenRouter account is required to download public models or use local chat. Model downloads and optional Hugging Face access requests are sent directly to the model host. That host receives normal network information such as your IP address and requested file.</p>
+<h2>Optional AURA Link in version 1.0.8 and later</h2>
+<p>Sharing is off by default. In hosted AURA Link mode, GitHub Pages serves the website. The phone can use the camera to read a QR code or you can enter a code manually. Cloudflare processes temporary pairing codes, device and model labels and WebRTC connection details. Network addresses may be visible to the hosting and signaling services, Google and Cloudflare STUN services and the other peer. Chat text and replies use the direct encrypted WebRTC connection after approval. Only approve a computer you recognize.</p>
+<p>The approved computer receives the shared model identifier and replies. AURA keeps the desktop conversation in memory, separate from saved phone chats. AURA Link chat does not use OpenRouter. Stop sharing from AURA or its notification to end the session and discard the active model conversation. The computer may keep copies.</p>
+<p>AI Hotspot uses a connected-device foreground service, network permissions and a temporary wake lock during generation. Sharing can use battery and warm the phone.</p>
 <h2>Optional OpenRouter chat</h2>
 <p>Online chat is enabled only after you choose to connect your OpenRouter account. Authorization takes place in your browser on OpenRouter&#x27;s website. AURA receives an API key for your account, not your OpenRouter password.</p>
 <p>The browser authorization callback is hosted on HawkFranklin&#x27;s website using GitHub Pages. The hosting provider receives the callback request, which can include a short-lived authorization code and state. The API key is exchanged only by AURA on your phone and is not sent to that website. The callback page removes query values from the visible browser history and does not deliberately log them or include third-party scripts. Hosting-provider request processing still applies; GitHub states that it logs visitor IP addresses for security. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noopener noreferrer">GitHub Pages data collection</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">GitHub Privacy Statement</a>.</p>
@@ -30,10 +34,10 @@
 <p>Deleting a chat removes its local saved copy. It does not submit a deletion request to OpenRouter, its providers, or a previous backup service. Disconnecting OpenRouter removes AURA&#x27;s locally stored connection; it does not revoke the remote API key or close your OpenRouter account. Manage or revoke access in OpenRouter&#x27;s account settings. Clearing app data or uninstalling removes app-owned local data, subject to Android&#x27;s behavior and any earlier backups.</p>
 <h2>Permissions</h2>
 <ul>
-<li>Internet: model downloads, optional authentication/catalog requests and online chat.</li>
-<li>Camera/photos: local image input, when you choose that feature.</li>
+<li>Internet: model downloads, optional authentication/catalog requests, online chat and optional AURA Link connectivity.</li>
+<li>Camera/photos: local image input and optional AURA Link QR scanning.</li>
 <li>Microphone: local audio input and device speech recognition features.</li>
-<li>Notifications/foreground service: model download progress and completion.</li>
+<li>Notifications/foreground service: model download progress, completion and active sharing controls.</li>
 </ul>
 <p>Device dictation uses Android&#x27;s configured speech recognition service. Its processing, network use and policies depend on the service installed on your device; AURA does not guarantee every dictation service is offline. Online text chat does not automatically upload camera images or microphone recordings.</p>
 <h2>Analytics and advertising</h2>

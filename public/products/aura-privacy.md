@@ -14,6 +14,14 @@ public models or use local chat. Model downloads and optional Hugging Face
 access requests are sent directly to the model host. That host receives normal
 network information such as your IP address and requested file.
 
+## Optional AURA Link in version 1.0.8 and later
+
+Sharing is off by default. In hosted AURA Link mode, GitHub Pages serves the website. The phone can use the camera to read a QR code or you can enter a code manually. Cloudflare processes temporary pairing codes, device and model labels and WebRTC connection details. Network addresses may be visible to the hosting and signaling services, Google and Cloudflare STUN services and the other peer. Chat text and replies use the direct encrypted WebRTC connection after approval. Only approve a computer you recognize.
+
+The approved computer receives the shared model identifier and replies. AURA keeps the desktop conversation in memory, separate from saved phone chats. AURA Link chat does not use OpenRouter. Stop sharing from AURA or its notification to end the session and discard the active model conversation. The computer may keep copies.
+
+AI Hotspot uses a connected-device foreground service, network permissions and a temporary wake lock during generation. Sharing can use battery and warm the phone.
+
 ## Optional OpenRouter chat
 
 Online chat is enabled only after you choose to connect your OpenRouter account.
@@ -87,10 +95,10 @@ subject to Android's behavior and any earlier backups.
 
 ## Permissions
 
-- Internet: model downloads, optional authentication/catalog requests and online chat.
-- Camera/photos: local image input, when you choose that feature.
+- Internet: model downloads, optional authentication/catalog requests, online chat and optional AURA Link connectivity.
+- Camera/photos: local image input and optional AURA Link QR scanning.
 - Microphone: local audio input and device speech recognition features.
-- Notifications/foreground service: model download progress and completion.
+- Notifications/foreground service: model download progress, completion and active sharing controls.
 
 Device dictation uses Android's configured speech recognition service. Its
 processing, network use and policies depend on the service installed on your
